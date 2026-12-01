@@ -26,7 +26,7 @@ Especializado en análisis de datos, visualización y programación de sistemas.
 <a href="https://github.com/Christian-F-Badillo" class="cb-social-icon" aria-label="GitHub" target="_blank" rel="noopener">
 <i class="bi bi-github"></i>
 </a>
-<a href="htttps://www.linkedin.com/in/christian-badillo" class="cb-social-icon" aria-label="LinkedIn" target="_blank" rel="noopener">
+<a href="https://linkedin.com/in/christian-franciso-badillo-hernandez" class="cb-social-icon" aria-label="LinkedIn" target="_blank" rel="noopener">
 <i class="bi bi-linkedin"></i>
 </a>
 </div>
@@ -35,7 +35,7 @@ Especializado en análisis de datos, visualización y programación de sistemas.
 </div>
 <div class="cb-hero-photo">
 <div class="cb-profile-ring">
-<img src="assets/profile/chris.png" alt="Christian Badillo" class="cb-profile-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+<img src="/assets/profile/chris.png" alt="Christian Badillo" class="cb-profile-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
 <div class="cb-profile-placeholder" style="display:none;">CB</div>
 </div>
 </div>
@@ -60,13 +60,13 @@ Soy un <strong>desarrollador independiente</strong> y científico de datos con e
 <a href="mailto:cris.badillo1408@gmail.com" class="cb-btn cb-btn-primary">
     <i class="bi bi-envelope"></i> Contactar
 </a>
-<a href="projects/index.qmd" class="cb-btn cb-btn-outline">
+<a href="/projects/index.qmd" class="cb-btn cb-btn-outline">
     <i class="bi bi-folder2-open"></i> Proyectos
 </a>
-<a href="blog/index.qmd" class="cb-btn cb-btn-outline">
+<a href="/blog/index.qmd" class="cb-btn cb-btn-outline">
     <i class="bi bi-book"></i> Blog
 </a>
-<a href="documents/cv.pdf" class="cb-btn cb-btn-outline" target="_blank">
+<a href="/documents/cv.pdf" class="cb-btn cb-btn-outline" target="_blank">
     <i class="bi bi-file-earmark-person"></i> Curriculum Vitae
 </a>
 </div>
